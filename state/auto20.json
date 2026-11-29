@@ -20524,7 +20524,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-11-29T19:32:43Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -20559,7 +20559,10 @@
       "reservation_id": "19c26bb7-6a45-402c-a540-db851f37e3fc",
       "buffer_channel_id": "6ad6c095778b240e2f624d3b",
       "buffer_handle": "dreamvoid26",
-      "buffer_due_at": "2026-11-29T20:00:00+00:00"
+      "buffer_due_at": "2026-11-29T20:00:00.000Z",
+      "buffer_post_id": "6b0c7feb29c771e720cfefc9",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-11-29T19:40:15.456704+00:00"
     },
     {
       "clip_id": "RoughTangibleTarsierNotATK-OXIoChkluWjpD15G",
