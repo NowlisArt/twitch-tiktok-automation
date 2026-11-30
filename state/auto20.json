@@ -20457,7 +20457,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-11-29T19:32:43Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -20496,7 +20496,10 @@
       "reservation_id": "6d6cf718-1fd5-40ce-a7a0-14d54f201585",
       "buffer_channel_id": "6ade2e8c2f1f5ed648cabd2c",
       "buffer_handle": "suhshine28",
-      "buffer_due_at": "2026-11-30T10:00:00+00:00"
+      "buffer_due_at": "2026-11-30T10:00:00.000Z",
+      "buffer_post_id": "6b0cd33b3e3c740122060af7",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-11-30T01:36:53.428398+00:00"
     },
     {
       "clip_id": "DistinctObedientAlmondOSfrog-SvFZLprAh1Bu_RKQ",
