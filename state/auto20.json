@@ -21197,7 +21197,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-02T14:06:21Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -21232,7 +21232,10 @@
       "reservation_id": "b0ba739b-3a68-4f3f-a1c7-c46c8bc02a0f",
       "buffer_channel_id": "6ad6c095778b240e2f624d3b",
       "buffer_handle": "dreamvoid26",
-      "buffer_due_at": "2026-12-02T16:00:00+00:00"
+      "buffer_due_at": "2026-12-02T16:00:00.000Z",
+      "buffer_post_id": "6b1027e967b1ec92028296e4",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-02T14:14:29.879453+00:00"
     },
     {
       "clip_id": "SuaveViscousGoblinTheTarFu-kq1UU1r19dM3vlmw",
