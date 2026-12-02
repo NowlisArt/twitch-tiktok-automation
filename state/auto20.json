@@ -21343,7 +21343,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-02T14:06:21Z",
-      "status": "approved_for_distribution",
+      "status": "buffer_submission_pending",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -21373,7 +21373,12 @@
       "editorial_review_status": "automatic_checks_passed",
       "quality_score_verified": false,
       "quality_score": null,
-      "approval_method": "automatic_machine_checks"
+      "approval_method": "automatic_machine_checks",
+      "reserved_for": "novel",
+      "reservation_id": "0370fb67-dd22-4e21-8123-fa10e76550ac",
+      "buffer_channel_id": "6ae262582f1f5ed648022a42",
+      "buffer_handle": "novel.novel601",
+      "buffer_due_at": "2026-12-02T16:00:00+00:00"
     },
     {
       "clip_id": "BrightBelovedEyeballRedCoat-iyGisYTB5RRr-O5f",
