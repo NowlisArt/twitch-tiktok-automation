@@ -22701,7 +22701,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-05T09:44:29Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -22740,7 +22740,10 @@
       "reservation_id": "f0bbee48-073c-48a8-9bff-78f65d4234ae",
       "buffer_channel_id": "6ade2e8c2f1f5ed648cabd2c",
       "buffer_handle": "suhshine28",
-      "buffer_due_at": "2026-12-05T20:00:00+00:00"
+      "buffer_due_at": "2026-12-05T20:00:00.000Z",
+      "buffer_post_id": "6b145df3917a597feb4aaa34",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-05T18:54:38.465755+00:00"
     },
     {
       "clip_id": "SassyCleverRabbitTinyFace-uykI-9KZSwAbh_Dr",
