@@ -22841,7 +22841,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-05T09:44:29Z",
-      "status": "approved_for_distribution",
+      "status": "buffer_submission_pending",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -22871,7 +22871,12 @@
       "editorial_review_status": "automatic_checks_passed",
       "quality_score_verified": false,
       "quality_score": null,
-      "approval_method": "automatic_machine_checks"
+      "approval_method": "automatic_machine_checks",
+      "reserved_for": "novel",
+      "reservation_id": "2d32298f-8655-4028-9335-b4644e32546d",
+      "buffer_channel_id": "6ae262582f1f5ed648022a42",
+      "buffer_handle": "novel.novel601",
+      "buffer_due_at": "2026-12-05T13:00:00+00:00"
     },
     {
       "clip_id": "CuriousEnchantingMeatloafMoreCowbell-XjlS7rEbdk4CYyzv",
