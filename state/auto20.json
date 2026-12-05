@@ -22768,7 +22768,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-05T09:44:29Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -22803,7 +22803,10 @@
       "reservation_id": "0c5d03c9-638d-493e-a796-ca3d63fcdab9",
       "buffer_channel_id": "6adfa6322f1f5ed648ddec86",
       "buffer_handle": "pure.life.26",
-      "buffer_due_at": "2026-12-05T13:00:00+00:00"
+      "buffer_due_at": "2026-12-05T13:00:00.000Z",
+      "buffer_post_id": "6b13e239e0bb41a28e501f51",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-05T10:05:31.298781+00:00"
     },
     {
       "clip_id": "TangiblePoisedPelicanPastaThat-bcASycc1AYguAw7_",
