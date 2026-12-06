@@ -23376,7 +23376,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-06T09:25:47Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -23415,7 +23415,10 @@
       "reservation_id": "d714a906-9411-46a7-ae07-db22b70506df",
       "buffer_channel_id": "6ad6c095778b240e2f624d3b",
       "buffer_handle": "dreamvoid26",
-      "buffer_due_at": "2026-12-06T20:00:00+00:00"
+      "buffer_due_at": "2026-12-06T20:00:00.000Z",
+      "buffer_post_id": "6b15a50ab623788d98c6c9b1",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-06T18:10:12.773792+00:00"
     },
     {
       "clip_id": "RockyWildCurlewCopyThis-w-97yV9d2XjWQfVo",
