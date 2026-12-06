@@ -23437,7 +23437,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-06T09:25:47Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -23472,7 +23472,10 @@
       "reservation_id": "58381004-baa3-4920-af96-7e0ef420e89a",
       "buffer_channel_id": "6ade2e8c2f1f5ed648cabd2c",
       "buffer_handle": "suhshine28",
-      "buffer_due_at": "2026-12-06T13:00:00+00:00"
+      "buffer_due_at": "2026-12-06T13:00:00.000Z",
+      "buffer_post_id": "6b152ed41835e1e9e9374d05",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-06T09:44:38.850462+00:00"
     },
     {
       "clip_id": "HomelyYummyIcecreamItsBoshyTime-knY8dYUjOnEZkZmA",
