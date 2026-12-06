@@ -23510,7 +23510,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-06T09:25:47Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -23545,7 +23545,10 @@
       "reservation_id": "9e25718b-dae4-43fd-8cc0-71ce49f80178",
       "buffer_channel_id": "6adfa6322f1f5ed648ddec86",
       "buffer_handle": "pure.life.26",
-      "buffer_due_at": "2026-12-06T13:00:00+00:00"
+      "buffer_due_at": "2026-12-06T13:00:00.000Z",
+      "buffer_post_id": "6b152ee38f3fff7d72dc21a4",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-06T09:44:38.850462+00:00"
     },
     {
       "clip_id": "SuaveGlamorousFinchKevinTurtle-32YnwQmyQ6cK3KQa",
