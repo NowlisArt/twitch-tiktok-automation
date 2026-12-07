@@ -24041,7 +24041,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-07T00:35:10Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -24076,7 +24076,10 @@
       "reservation_id": "f58276b0-6a15-4b6e-b1a9-ecce9b2063fb",
       "buffer_channel_id": "6ae262582f1f5ed648022a42",
       "buffer_handle": "novel.novel601",
-      "buffer_due_at": "2026-12-07T10:00:00+00:00"
+      "buffer_due_at": "2026-12-07T10:00:00.000Z",
+      "buffer_post_id": "6b1601e6e64ea5ccb4fa8d00",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-07T00:46:09.588618+00:00"
     },
     {
       "clip_id": "HungryCourageousPeppermintSmoocherZ-r0XSMwYmWSrOIXta",
