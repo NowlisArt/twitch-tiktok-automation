@@ -24645,7 +24645,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-07T23:13:05Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -24680,7 +24680,10 @@
       "reservation_id": "f22133b8-3c6b-4f41-a6ab-d31498f752a7",
       "buffer_channel_id": "6adfa6322f1f5ed648ddec86",
       "buffer_handle": "pure.life.26",
-      "buffer_due_at": "2026-12-08T10:00:00+00:00"
+      "buffer_due_at": "2026-12-08T10:00:00.000Z",
+      "buffer_post_id": "6b1740006da600ca1563d84e",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-07T23:22:33.737410+00:00"
     },
     {
       "clip_id": "SavoryClumsyArmadilloBleedPurple-ihAH9Y-8GmwEBeTK",
