@@ -24270,7 +24270,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-07T08:53:30Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -24309,7 +24309,10 @@
       "reservation_id": "68aa88d2-085d-4527-9ca6-8971e7464f28",
       "buffer_channel_id": "6ade2e8c2f1f5ed648cabd2c",
       "buffer_handle": "suhshine28",
-      "buffer_due_at": "2026-12-08T10:00:00+00:00"
+      "buffer_due_at": "2026-12-08T10:00:00.000Z",
+      "buffer_post_id": "6b173d7f86f1594f80a572cf",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-07T23:12:56.819211+00:00"
     },
     {
       "clip_id": "SnappyClumsyEelPrimeMe-TVZswXqi94z7GNrP",
