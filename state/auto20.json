@@ -25006,7 +25006,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-08T08:32:23Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -25041,7 +25041,10 @@
       "reservation_id": "3c5103e2-bbbe-49f4-bb8b-af65e3744d38",
       "buffer_channel_id": "6ae262582f1f5ed648022a42",
       "buffer_handle": "novel.novel601",
-      "buffer_due_at": "2026-12-08T13:00:00+00:00"
+      "buffer_due_at": "2026-12-08T13:00:00.000Z",
+      "buffer_post_id": "6b17c3296e225e329e0ab39b",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-08T08:41:50.976498+00:00"
     },
     {
       "clip_id": "BloodyTolerantThymeGivePLZ-JaJpXOJjW52Y2i78",
