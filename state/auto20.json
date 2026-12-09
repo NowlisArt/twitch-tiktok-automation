@@ -25683,7 +25683,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-09T21:37:08Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -25718,7 +25718,10 @@
       "reservation_id": "edb5e0b8-5bde-44ea-9048-f679abbb7cb9",
       "buffer_channel_id": "6ae262582f1f5ed648022a42",
       "buffer_handle": "novel.novel601",
-      "buffer_due_at": "2026-12-10T10:00:00+00:00"
+      "buffer_due_at": "2026-12-10T10:00:00.000Z",
+      "buffer_post_id": "6b19cdbdac120e078d1c3ab4",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-09T21:51:39.267730+00:00"
     },
     {
       "clip_id": "CleanFuriousWaffleArgieB8-CEFd3Yv6E-wd1KdG",
