@@ -26147,7 +26147,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-10T18:34:13Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -26182,7 +26182,10 @@
       "reservation_id": "e8b707c0-b2f3-46f4-9731-47df20694a3b",
       "buffer_channel_id": "6adfa6322f1f5ed648ddec86",
       "buffer_handle": "pure.life.26",
-      "buffer_due_at": "2026-12-10T20:00:00+00:00"
+      "buffer_due_at": "2026-12-10T20:00:00.000Z",
+      "buffer_post_id": "6b1af297852692b83dfe90a2",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-10T18:41:24.862885+00:00"
     },
     {
       "clip_id": "BeautifulPlainNightingaleWow-DNGEdXkTCdZDsYb5",
