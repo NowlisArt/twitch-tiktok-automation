@@ -25541,7 +25541,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-09T21:37:08Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -25580,7 +25580,10 @@
       "reservation_id": "bf0495ad-45b7-459f-8b4b-845946b3ca53",
       "buffer_channel_id": "6ad6c095778b240e2f624d3b",
       "buffer_handle": "dreamvoid26",
-      "buffer_due_at": "2026-12-10T13:00:00+00:00"
+      "buffer_due_at": "2026-12-10T13:00:00.000Z",
+      "buffer_post_id": "6b1a7776f8bdb4a1b1c8affd",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-10T09:57:03.700585+00:00"
     },
     {
       "clip_id": "ConfidentAlertPassionfruitThunBeast-s7d4n219zAPJEeso",
