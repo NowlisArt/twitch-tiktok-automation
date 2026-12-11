@@ -26447,7 +26447,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-11T00:38:57Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -26486,7 +26486,10 @@
       "reservation_id": "f3a31749-9ae0-4c05-a64f-4bf85c15646c",
       "buffer_channel_id": "6ae262582f1f5ed648022a42",
       "buffer_handle": "novel.novel601",
-      "buffer_due_at": "2026-12-11T10:00:00+00:00"
+      "buffer_due_at": "2026-12-11T10:00:00.000Z",
+      "buffer_post_id": "6b1b7262898034b45232f6a4",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-11T03:47:41.242584+00:00"
     },
     {
       "clip_id": "FineHeadstrongSageMau5-76SzzerMTkfcnsiT",
