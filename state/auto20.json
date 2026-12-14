@@ -27651,7 +27651,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-13T18:21:13Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -27690,7 +27690,10 @@
       "reservation_id": "9d3eb6d3-7361-4c2c-8e5b-738d78f2b123",
       "buffer_channel_id": "6ae262582f1f5ed648022a42",
       "buffer_handle": "novel.novel601",
-      "buffer_due_at": "2026-12-14T10:00:00+00:00"
+      "buffer_due_at": "2026-12-14T10:00:00.000Z",
+      "buffer_post_id": "6b1fa5245764005428cb3c93",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-14T08:13:16.815645+00:00"
     },
     {
       "clip_id": "AliveNastyClipsmomMingLee-eMxgOKj3tRaoVqgp",
