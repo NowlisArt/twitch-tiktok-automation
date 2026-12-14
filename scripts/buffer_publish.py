@@ -50,7 +50,27 @@ def error_detail(data, query, key):
     return operation + ': ' + (' | '.join(details) or 'missing GraphQL data')
 
 
+class TemporaryReadError(BufferError):
+    """Provider or transport failure eligible for a bounded read retry."""
+
+
 def request(query, variables=None):
+    if not query.lstrip().startswith('query'):
+        return request_once(query, variables)
+    for attempt in range(3):
+        try:
+            return request_once(query, variables)
+        except (TemporaryReadError, urllib.error.URLError, TimeoutError, ConnectionError,
+                json.JSONDecodeError) as exc:
+            if attempt == 2:
+                raise
+            delay = (3, 12)[attempt]
+            print('BUFFER READ RETRY', attempt + 1, 'in', delay, 'seconds',
+                  str(exc) if isinstance(exc, BufferError) else type(exc).__name__)
+            time.sleep(delay)
+
+
+def request_once(query, variables=None):
     key_name = KEY_ENV.get()
     key = os.getenv(key_name)
     if not key:
@@ -66,9 +86,24 @@ def request(query, variables=None):
             body = json.loads(exc.read(65536))
         except (ValueError, OSError):
             body = {}
-        raise BufferError(f'Buffer HTTP {exc.code}; ' + error_detail(body, query, key)) from None
+        failure = TemporaryReadError if exc.code in (408, 500, 502, 503, 504) else BufferError
+        raise failure(f'Buffer HTTP {exc.code}; ' + error_detail(body, query, key)) from None
     if not isinstance(data, dict) or data.get('errors') or not isinstance(data.get('data'), dict):
-        raise BufferError('Buffer GraphQL ' + error_detail(data, query, key))
+        errors = data.get('errors') if isinstance(data, dict) else None
+        transient = ('INTERNAL_SERVER_ERROR', 'INTERNAL_ERROR', 'SERVICE_UNAVAILABLE',
+                     'TIMEOUT', 'GATEWAY_TIMEOUT', 'UPSTREAM_ERROR')
+        def temporary(error):
+            if not isinstance(error, dict):
+                return False
+            ext = error.get('extensions')
+            code = ext.get('code') if isinstance(ext, dict) else None
+            if code:
+                return code in transient
+            return str(error.get('message', '')).lower().strip(' .') in (
+                'internal server error', 'service unavailable', 'gateway timeout', 'timeout')
+        retry = isinstance(errors, list) and errors and all(map(temporary, errors))
+        failure = TemporaryReadError if retry else BufferError
+        raise failure('Buffer GraphQL ' + error_detail(data, query, key))
     return data['data']
 
 
