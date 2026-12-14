@@ -28022,7 +28022,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-14T08:13:26Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -28057,7 +28057,10 @@
       "reservation_id": "e5f99d82-4a87-4b11-8698-28a62b3858b0",
       "buffer_channel_id": "6ade2e8c2f1f5ed648cabd2c",
       "buffer_handle": "suhshine28",
-      "buffer_due_at": "2026-12-14T10:00:00+00:00"
+      "buffer_due_at": "2026-12-14T10:00:00.000Z",
+      "buffer_post_id": "6b1fa93ecc218f1d97f8c7b6",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-14T08:29:35.401913+00:00"
     },
     {
       "clip_id": "LuckyCoweringAsteriskEagleEye-dmf6EuWhT8LNPsB3",
