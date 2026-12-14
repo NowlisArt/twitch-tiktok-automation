@@ -28409,7 +28409,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-14T22:00:37Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -28444,7 +28444,10 @@
       "reservation_id": "fc4e7486-8a19-4fc4-b8c4-5d16428d6b2e",
       "buffer_channel_id": "6ad6c095778b240e2f624d3b",
       "buffer_handle": "dreamvoid26",
-      "buffer_due_at": "2026-12-15T10:00:00+00:00"
+      "buffer_due_at": "2026-12-15T10:00:00.000Z",
+      "buffer_post_id": "6b2068c748a3319c55ff1b3e",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-14T22:07:30.113019+00:00"
     },
     {
       "clip_id": "SpineyPlausiblePoxFreakinStinkin-SWg3ntL4MeXi9ud7",
