@@ -5,6 +5,7 @@ import datetime as dt
 import hashlib
 import json
 import os
+import re
 import time
 import urllib.error
 import urllib.request
@@ -24,6 +25,31 @@ POST_FIELDS = 'id channelId dueAt text status sentAt externalLink assets { sourc
 KEY_ENV = ContextVar('buffer_key_env', default='BUFFER_API_KEY')
 
 
+class BufferError(RuntimeError):
+    """Only sanitized diagnostics, safe to include for optional accounts."""
+
+
+def error_detail(data, query, key):
+    operation = next((name for name in ('createPost', 'channels', 'posts', '__type', 'account')
+                      if name in query), 'unknown')
+    errors = data.get('errors') if isinstance(data, dict) else None
+    details = []
+    for err in errors[:3] if isinstance(errors, list) else []:
+        if not isinstance(err, dict):
+            continue
+        ext = err.get('extensions')
+        code = str(ext.get('code', 'UNKNOWN')) if isinstance(ext, dict) else 'UNKNOWN'
+        if not re.fullmatch('[A-Z_0-9]{1,60}', code) or key in code:
+            code = 'UNKNOWN'
+        # Mutation errors may echo captions or media URLs. Never log their text.
+        msg = '' if query.lstrip().startswith('mutation') else str(err.get('message', ''))
+        msg = msg.replace(key, '[redacted]')
+        msg = re.sub(r'(?i)(bearer|authorization|token|password|api[_ -]?key)\b.*', '[redacted]', msg, flags=re.S)
+        msg = re.sub(r'https?://\S+|\S+@\S+|[\w.-]{20,}', '[redacted]', msg)
+        details.append(code + ' ' + ' '.join(msg.split())[:220])
+    return operation + ': ' + (' | '.join(details) or 'missing GraphQL data')
+
+
 def request(query, variables=None):
     key_name = KEY_ENV.get()
     key = os.getenv(key_name)
@@ -36,9 +62,13 @@ def request(query, variables=None):
         with urllib.request.urlopen(req, timeout=40) as response:
             data = json.load(response)
     except urllib.error.HTTPError as exc:
-        raise RuntimeError(f'Buffer HTTP {exc.code}; inspect connection/quota; no mutation retry') from None
-    if data.get('errors') or not isinstance(data.get('data'), dict):
-        raise RuntimeError('Buffer GraphQL rejected request; no mutation retry; inspect API contract')
+        try:
+            body = json.loads(exc.read(65536))
+        except (ValueError, OSError):
+            body = {}
+        raise BufferError(f'Buffer HTTP {exc.code}; ' + error_detail(body, query, key)) from None
+    if not isinstance(data, dict) or data.get('errors') or not isinstance(data.get('data'), dict):
+        raise BufferError('Buffer GraphQL ' + error_detail(data, query, key))
     return data['data']
 
 
@@ -297,6 +327,8 @@ def collect_accounts(configured):
                 checked_keys.add(key_name)
             queue = fetch_posts(org, account)
         except Exception as exc:
+            if isinstance(exc, BufferError):
+                print('BUFFER CHECK FAILED', account['id'], str(exc))
             if not account.get('optional') and not (isinstance(exc, RuntimeError) and str(exc).startswith('Buffer HTTP 401;')):
                 raise
             blocked.append({'id': account['id'], 'reason': 'verification_failed', 'error_type': type(exc).__name__})
