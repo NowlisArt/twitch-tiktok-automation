@@ -29234,7 +29234,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-16T17:51:40Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -29273,7 +29273,10 @@
       "reservation_id": "221099f8-2305-495a-be93-246c4cb31ee9",
       "buffer_channel_id": "6ade2e8c2f1f5ed648cabd2c",
       "buffer_handle": "suhshine28",
-      "buffer_due_at": "2026-12-17T10:00:00+00:00"
+      "buffer_due_at": "2026-12-17T10:00:00.000Z",
+      "buffer_post_id": "6b2308cfafee31a43096cfcd",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-16T21:55:21.203378+00:00"
     },
     {
       "clip_id": "ShinyFamousWaterOSfrog--Vbyhw85FXNzYznr",
