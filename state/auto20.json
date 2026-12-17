@@ -30049,7 +30049,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-17T10:27:42Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -30084,7 +30084,10 @@
       "reservation_id": "98064dfd-14e6-4ac3-b6d0-18155e1ec085",
       "buffer_channel_id": "6adfa6322f1f5ed648ddec86",
       "buffer_handle": "pure.life.26",
-      "buffer_due_at": "2026-12-17T16:00:00+00:00"
+      "buffer_due_at": "2026-12-17T16:00:00.000Z",
+      "buffer_post_id": "6b23bc3ceba665666c6cb6d1",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-17T10:39:45.042148+00:00"
     },
     {
       "clip_id": "LittlePopularWolfRuleFive-KZ0hIaDMpHVNEu10",
