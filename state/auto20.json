@@ -31458,7 +31458,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-18T21:24:46Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -31493,7 +31493,10 @@
       "reservation_id": "e9706599-b6cc-4ae6-964b-0d9a0340221d",
       "buffer_channel_id": "6adfa6322f1f5ed648ddec86",
       "buffer_handle": "pure.life.26",
-      "buffer_due_at": "2026-12-19T10:00:00+00:00"
+      "buffer_due_at": "2026-12-19T10:00:00.000Z",
+      "buffer_post_id": "6b25a68356327681b0c4ce4a",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-18T21:31:32.385722+00:00"
     }
   ],
   "processed_ids": [
