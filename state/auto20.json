@@ -31093,7 +31093,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-18T13:06:16Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -31132,7 +31132,10 @@
       "reservation_id": "1b28ecf0-ba97-4f6a-a1a7-4edd92ead1c5",
       "buffer_channel_id": "6ae262582f1f5ed648022a42",
       "buffer_handle": "novel.novel601",
-      "buffer_due_at": "2026-12-18T16:00:00+00:00"
+      "buffer_due_at": "2026-12-18T16:00:00.000Z",
+      "buffer_post_id": "6b25410f920e14824b42d8b7",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-18T14:19:53.274162+00:00"
     },
     {
       "clip_id": "CallousChillyPrariedogUWot-tuamMx3Fhi9wcFP_",
