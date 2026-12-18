@@ -30937,7 +30937,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-18T07:06:56Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -30972,7 +30972,10 @@
       "reservation_id": "cc9ade39-896b-441c-b0fb-a55caa97a009",
       "buffer_channel_id": "6ad6c095778b240e2f624d3b",
       "buffer_handle": "dreamvoid26",
-      "buffer_due_at": "2026-12-18T10:00:00+00:00"
+      "buffer_due_at": "2026-12-18T10:00:00.000Z",
+      "buffer_post_id": "6b24ddde87fe2d6a4474600f",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-18T07:16:01.629001+00:00"
     },
     {
       "clip_id": "ProudHyperDugongSpicyBoy-Z5lGDUYHjB75iXhF",
