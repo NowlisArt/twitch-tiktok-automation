@@ -31624,7 +31624,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-19T14:33:36Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -31659,7 +31659,10 @@
       "reservation_id": "4a5938f9-810e-49fa-b407-ec16786ac91f",
       "buffer_channel_id": "6ade2e8c2f1f5ed648cabd2c",
       "buffer_handle": "suhshine28",
-      "buffer_due_at": "2026-12-19T16:00:00+00:00"
+      "buffer_due_at": "2026-12-19T16:00:00.000Z",
+      "buffer_post_id": "6b26970771b6616dbbffc6d0",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-19T14:38:48.434075+00:00"
     },
     {
       "clip_id": "CorrectShakingDragonflyResidentSleeper-jepUY0M-2-B21FZm",
