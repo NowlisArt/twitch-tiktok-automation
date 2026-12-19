@@ -31770,7 +31770,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-19T14:33:36Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -31805,7 +31805,10 @@
       "reservation_id": "f39372bc-b0a0-4ece-baa3-3617192d215f",
       "buffer_channel_id": "6ad6c095778b240e2f624d3b",
       "buffer_handle": "dreamvoid26",
-      "buffer_due_at": "2026-12-19T16:00:00+00:00"
+      "buffer_due_at": "2026-12-19T16:00:00.000Z",
+      "buffer_post_id": "6b26970eb93d5bf2fbab5634",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-19T14:38:48.434075+00:00"
     },
     {
       "clip_id": "FrailAlluringHorsePeoplesChamp-QYp2aL9Qwe3ZcyWw",
