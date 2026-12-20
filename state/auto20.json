@@ -32603,7 +32603,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-20T13:43:19Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -32642,7 +32642,10 @@
       "reservation_id": "1311450d-a176-487c-b389-c64c5ae73183",
       "buffer_channel_id": "6adfa6322f1f5ed648ddec86",
       "buffer_handle": "pure.life.26",
-      "buffer_due_at": "2026-12-20T18:00:00+00:00"
+      "buffer_due_at": "2026-12-20T18:00:00.000Z",
+      "buffer_post_id": "6b27f4a8ba690c34a1562d65",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-20T15:30:43.950564+00:00"
     },
     {
       "clip_id": "SullenLaconicEyeballDatSheffy-lOT3XFgTN9JHSZhj",
