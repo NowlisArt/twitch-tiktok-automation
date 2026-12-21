@@ -34399,7 +34399,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-21T19:24:55Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -34434,7 +34434,10 @@
       "reservation_id": "ac994d33-9fd3-4863-99f8-5d53b8ef8a5a",
       "buffer_channel_id": "6adfa6322f1f5ed648ddec86",
       "buffer_handle": "pure.life.26",
-      "buffer_due_at": "2026-12-22T10:00:00+00:00"
+      "buffer_due_at": "2026-12-22T10:00:00.000Z",
+      "buffer_post_id": "6b297ec7559f09b033d03fce",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-21T19:32:18.145962+00:00"
     },
     {
       "clip_id": "PlumpCreativeCourgetteCorgiDerp-BbH_vPEi0jBlgYC8",
