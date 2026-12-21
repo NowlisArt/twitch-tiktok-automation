@@ -33572,7 +33572,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-21T02:34:30Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -33607,7 +33607,10 @@
       "reservation_id": "e10aec7e-24ff-40b0-8f96-93a4f6e725ca",
       "buffer_channel_id": "6ad6c095778b240e2f624d3b",
       "buffer_handle": "dreamvoid26",
-      "buffer_due_at": "2026-12-21T16:00:00+00:00"
+      "buffer_due_at": "2026-12-21T16:00:00.000Z",
+      "buffer_post_id": "6b28958f69ca630ae26ad40f",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-21T02:56:37.916799+00:00"
     },
     {
       "clip_id": "AmazingVivaciousRuffSuperVinlin-FIIA-m_KwBHTZE2P",
