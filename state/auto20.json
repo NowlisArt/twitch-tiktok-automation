@@ -34253,7 +34253,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-21T18:39:02Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -34288,7 +34288,10 @@
       "reservation_id": "302f5e04-bc1b-49a2-aee2-13b72aabcc52",
       "buffer_channel_id": "6ad6c095778b240e2f624d3b",
       "buffer_handle": "dreamvoid26",
-      "buffer_due_at": "2026-12-22T10:00:00+00:00"
+      "buffer_due_at": "2026-12-22T10:00:00.000Z",
+      "buffer_post_id": "6b2975bf3a7452f35c54dd3a",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-21T18:53:37.415564+00:00"
     },
     {
       "clip_id": "HonestAthleticWolverineKlappa-_ZrOu34qZshHpDO6",
