@@ -34766,7 +34766,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-22T01:48:49Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -34801,7 +34801,10 @@
       "reservation_id": "e337656e-a9c9-445f-a2c8-f8c2aebee81d",
       "buffer_channel_id": "6ade2e8c2f1f5ed648cabd2c",
       "buffer_handle": "suhshine28",
-      "buffer_due_at": "2026-12-22T16:00:00+00:00"
+      "buffer_due_at": "2026-12-22T16:00:00.000Z",
+      "buffer_post_id": "6b29db79b3b57be55d0f7751",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-22T02:06:37.403142+00:00"
     },
     {
       "clip_id": "EasySoftNikudonBloodTrail-YTIZSuHfm8mlUcID",
