@@ -35599,7 +35599,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-22T22:23:10Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -35634,7 +35634,10 @@
       "reservation_id": "d01c4704-8f40-474f-9fa0-b8e86a5479ac",
       "buffer_channel_id": "6adfa6322f1f5ed648ddec86",
       "buffer_handle": "pure.life.26",
-      "buffer_due_at": "2026-12-23T10:00:00+00:00"
+      "buffer_due_at": "2026-12-23T10:00:00.000Z",
+      "buffer_post_id": "6b2afc48e4cc67a486c69214",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-22T22:39:31.933352+00:00"
     },
     {
       "clip_id": "WildZealousEggnogArgieB8-qpcE4GXtQ5MycBaS",
