@@ -34993,7 +34993,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-22T09:28:25Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -35028,7 +35028,10 @@
       "reservation_id": "88df9cd2-7fb7-4857-a111-4e51bbc50ea8",
       "buffer_channel_id": "6adfa6322f1f5ed648ddec86",
       "buffer_handle": "pure.life.26",
-      "buffer_due_at": "2026-12-22T18:00:00+00:00"
+      "buffer_due_at": "2026-12-22T18:00:00.000Z",
+      "buffer_post_id": "6b2a476a7b2848b682e1c4e9",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-22T09:47:51.559959+00:00"
     },
     {
       "clip_id": "PunchyTolerantBadgerBibleThump-qoXWw1HpEvhG6qTp",
