@@ -35212,7 +35212,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-22T09:28:25Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -35247,7 +35247,10 @@
       "reservation_id": "a9f1b507-ffbd-420a-885c-21010f251e6c",
       "buffer_channel_id": "6ade2e8c2f1f5ed648cabd2c",
       "buffer_handle": "suhshine28",
-      "buffer_due_at": "2026-12-22T20:00:00+00:00"
+      "buffer_due_at": "2026-12-22T20:00:00.000Z",
+      "buffer_post_id": "6b2a477562e8666bf396c50c",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-22T09:47:51.559959+00:00"
     }
   ],
   "processed_ids": [
