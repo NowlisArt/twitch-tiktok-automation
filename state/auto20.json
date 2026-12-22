@@ -34912,7 +34912,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-22T01:48:49Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -34947,7 +34947,10 @@
       "reservation_id": "07c555ff-4004-4648-bb4d-3a9479dfbfbe",
       "buffer_channel_id": "6ad6c095778b240e2f624d3b",
       "buffer_handle": "dreamvoid26",
-      "buffer_due_at": "2026-12-22T18:00:00+00:00"
+      "buffer_due_at": "2026-12-22T18:00:00.000Z",
+      "buffer_post_id": "6b29db95b3fbd43a63a745e3",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-22T02:06:37.403142+00:00"
     }
   ],
   "processed_ids": [
