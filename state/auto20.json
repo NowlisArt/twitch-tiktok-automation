@@ -36264,7 +36264,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-23T18:10:05Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -36299,7 +36299,10 @@
       "reservation_id": "515da928-1ee8-44a3-a7e6-a9b6d68e82fa",
       "buffer_channel_id": "6adfa6322f1f5ed648ddec86",
       "buffer_handle": "pure.life.26",
-      "buffer_due_at": "2026-12-23T20:00:00+00:00"
+      "buffer_due_at": "2026-12-23T20:00:00.000Z",
+      "buffer_post_id": "6b2c1178921883d3dff2f1f2",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-23T18:21:31.700508+00:00"
     },
     {
       "clip_id": "HumbleShyCamelCmonBruh-yHSJD9oTWTIWeiqo",
