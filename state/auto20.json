@@ -36633,7 +36633,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-23T23:27:50Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -36668,7 +36668,10 @@
       "reservation_id": "693beb00-36dd-43cc-b061-faaa7c0be73f",
       "buffer_channel_id": "6ade2e8c2f1f5ed648cabd2c",
       "buffer_handle": "suhshine28",
-      "buffer_due_at": "2026-12-24T13:00:00+00:00"
+      "buffer_due_at": "2026-12-24T13:00:00.000Z",
+      "buffer_post_id": "6b2c5b1bfd474052d28d1421",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-23T23:35:45.143534+00:00"
     },
     {
       "clip_id": "NiceBoxyYakinikuPoooound-7N-wiXsHBUaiuf0o",
