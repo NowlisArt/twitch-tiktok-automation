@@ -36487,7 +36487,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-23T23:27:50Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -36522,7 +36522,10 @@
       "reservation_id": "64ab3919-f585-46ac-b059-34206e168099",
       "buffer_channel_id": "6adfa6322f1f5ed648ddec86",
       "buffer_handle": "pure.life.26",
-      "buffer_due_at": "2026-12-24T10:00:00+00:00"
+      "buffer_due_at": "2026-12-24T10:00:00.000Z",
+      "buffer_post_id": "6b2c5b13cf4001168b3f0080",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-23T23:35:45.143534+00:00"
     },
     {
       "clip_id": "CuteInterestingStarlingMau5-VtO_u_ex1x8lD2f5",
