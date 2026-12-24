@@ -36848,7 +36848,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-24T03:39:54Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -36883,7 +36883,10 @@
       "reservation_id": "7a918f1d-534e-48da-80db-da053b9af82b",
       "buffer_channel_id": "6ade2e8c2f1f5ed648cabd2c",
       "buffer_handle": "suhshine28",
-      "buffer_due_at": "2026-12-24T16:00:00+00:00"
+      "buffer_due_at": "2026-12-24T16:00:00.000Z",
+      "buffer_post_id": "6b2c97162880381f19314787",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-24T03:51:38.131863+00:00"
     },
     {
       "clip_id": "TawdryToughTardigradePeoplesChamp-gRMhHZioZGV0vOjN",
