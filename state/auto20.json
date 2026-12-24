@@ -37535,7 +37535,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-24T23:44:14Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -37570,7 +37570,10 @@
       "reservation_id": "f0506e9d-8dae-491a-821b-e807967d826c",
       "buffer_channel_id": "6ad6c095778b240e2f624d3b",
       "buffer_handle": "dreamvoid26",
-      "buffer_due_at": "2026-12-25T10:00:00+00:00"
+      "buffer_due_at": "2026-12-25T10:00:00.000Z",
+      "buffer_post_id": "6b2db1f86a8dfd2bf78e506c",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-24T23:59:14.732665+00:00"
     },
     {
       "clip_id": "ArtisticRelentlessCrabDendiFace-uvpFvxupaoA_qSKc",
