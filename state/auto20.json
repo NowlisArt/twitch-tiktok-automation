@@ -37900,7 +37900,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-25T06:53:21Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -37935,7 +37935,10 @@
       "reservation_id": "45cc412f-4e3a-40b0-8b4f-e0d9a678bc75",
       "buffer_channel_id": "6adfa6322f1f5ed648ddec86",
       "buffer_handle": "pure.life.26",
-      "buffer_due_at": "2026-12-25T13:00:00+00:00"
+      "buffer_due_at": "2026-12-25T13:00:00.000Z",
+      "buffer_post_id": "6b2e18ff20526577bb3e4d23",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-25T07:18:46.866216+00:00"
     },
     {
       "clip_id": "EndearingFinePassionfruitSaltBae-RqF4iud06waRV6zL",
