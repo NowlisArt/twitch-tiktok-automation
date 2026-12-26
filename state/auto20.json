@@ -38741,7 +38741,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-26T15:51:39Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -38776,7 +38776,10 @@
       "reservation_id": "8de9a07b-0557-4072-803d-3ed69cb1f526",
       "buffer_channel_id": "6ad6c095778b240e2f624d3b",
       "buffer_handle": "dreamvoid26",
-      "buffer_due_at": "2026-12-26T18:00:00+00:00"
+      "buffer_due_at": "2026-12-26T18:00:00.000Z",
+      "buffer_post_id": "6b2fe8876a8dfd2bf74a137e",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-26T16:15:59.702334+00:00"
     },
     {
       "clip_id": "BrightIntelligentClamPupper--0Gx3aQI2Acts37E",
