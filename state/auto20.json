@@ -38433,7 +38433,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-26T01:38:23Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -38472,7 +38472,10 @@
       "reservation_id": "4115ef58-ae38-4eb3-8e4d-d27c5d6cd783",
       "buffer_channel_id": "6ade2e8c2f1f5ed648cabd2c",
       "buffer_handle": "suhshine28",
-      "buffer_due_at": "2026-12-26T10:00:00+00:00"
+      "buffer_due_at": "2026-12-26T10:00:00.000Z",
+      "buffer_post_id": "6b2f81e320526577bbb50f2d",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-26T08:59:08.274034+00:00"
     },
     {
       "clip_id": "ElatedMoldyMangoFrankerZ-_xZo4K9e7Dp4p9BM",
