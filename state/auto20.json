@@ -38814,7 +38814,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-26T15:51:39Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -38849,7 +38849,10 @@
       "reservation_id": "92c92633-22d1-4648-9cc1-ebf45d66238e",
       "buffer_channel_id": "6ade2e8c2f1f5ed648cabd2c",
       "buffer_handle": "suhshine28",
-      "buffer_due_at": "2026-12-26T20:00:00+00:00"
+      "buffer_due_at": "2026-12-26T20:00:00.000Z",
+      "buffer_post_id": "6b2fe88b9150bd720ac15c0d",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-26T16:15:59.702334+00:00"
     },
     {
       "clip_id": "GenerousSucculentKathyPraiseIt-ftCZW0m5avRXjG9q",
