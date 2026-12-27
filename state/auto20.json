@@ -39477,7 +39477,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-27T23:12:19Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -39512,7 +39512,10 @@
       "reservation_id": "e0790135-471f-45a3-9587-6cdb3a923045",
       "buffer_channel_id": "6ad6c095778b240e2f624d3b",
       "buffer_handle": "dreamvoid26",
-      "buffer_due_at": "2026-12-28T10:00:00+00:00"
+      "buffer_due_at": "2026-12-28T10:00:00.000Z",
+      "buffer_post_id": "6b319fc7cd21efd262ca9ba2",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-27T23:30:06.399336+00:00"
     },
     {
       "clip_id": "PiercingPopularEmuPoooound-S85fJ8adpVWbSkC5",
