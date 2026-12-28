@@ -40083,7 +40083,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-28T22:36:02Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -40118,7 +40118,10 @@
       "reservation_id": "c9928675-f851-4f57-8abc-9ce569efd2b7",
       "buffer_channel_id": "6ad6c095778b240e2f624d3b",
       "buffer_handle": "dreamvoid26",
-      "buffer_due_at": "2026-12-29T10:00:00+00:00"
+      "buffer_due_at": "2026-12-29T10:00:00.000Z",
+      "buffer_post_id": "6b32e6415a6ad1030a01ae74",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-28T22:43:41.520995+00:00"
     },
     {
       "clip_id": "LovelyBlazingReindeerNomNom-dfUwJPCPbihi_OrW",
