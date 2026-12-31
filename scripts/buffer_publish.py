@@ -21,7 +21,7 @@ if not ACCOUNTS or len({a['channel_id'] for a in ACCOUNTS}) != len(ACCOUNTS) or 
     raise ValueError('Publishing accounts must have unique channel IDs and names')
 CHANNEL = ACCOUNTS[0]['channel_id']  # Legacy untagged receipts belong to Dream Void.
 ZONE = ZoneInfo(CONFIG['timezone'])
-POST_FIELDS = 'id channelId dueAt text status sentAt externalLink assets { source }'
+POST_FIELDS = 'id channelId dueAt text status sentAt externalLink error { message } assets { source }'
 KEY_ENV = ContextVar('buffer_key_env', default='BUFFER_API_KEY')
 
 
@@ -176,6 +176,20 @@ def clip_channel(clip):
     return CHANNEL
 
 
+def publishing_error(post):
+    """Keep the provider's display message, never its internal rawError payload."""
+    error = post.get('error')
+    message = str(error.get('message') or '') if isinstance(error, dict) else ''
+    for key_name in {a.get('api_key_env', 'BUFFER_API_KEY') for a in ACCOUNTS}:
+        key = os.getenv(key_name)
+        if key:
+            message = message.replace(key, '[redacted]')
+    message = re.sub(r'(?i)(bearer|authorization|token|password|api[_ -]?key)\b.*',
+                     '[redacted]', message, flags=re.S)
+    message = re.sub(r'https?://\S+|\S+@\S+|[\w.-]{32,}', '[redacted]', message)
+    return ' '.join(message.split())[:600]
+
+
 def reconcile(state, posts, now, account=None):
     account = account or ACCOUNTS[0]
     channel_id = account['channel_id']
@@ -203,8 +217,13 @@ def reconcile(state, posts, now, account=None):
                         buffer_public_url=post.get('externalLink'))
         elif post['status'] == 'error':
             clip['status'] = 'buffer_reported_failed'
+            clip['buffer_error'] = publishing_error(post) or 'Provider supplied no display message'
+            print('BUFFER PUBLISHING ERROR', account['id'], post['id'],
+                  post.get('dueAt'), clip['buffer_error'])
         else:
             clip['status'] = 'buffer_' + post['status']
+        if post['status'] != 'error':
+            clip.pop('buffer_error', None)
         print('BUFFER RECEIPT', clip['clip_id'], post['id'], post['status'], post.get('externalLink') or '')
 
 
@@ -416,7 +435,8 @@ def main(argv=None):
                             'planned_before_run': sum(target['id'] == a['id'] for _, _, target in proposed),
                             'confirmed_sent': sum(p['status'] == 'sent' for p in posts if p['channelId'] == a['channel_id']),
                             'posts': [{'id': p['id'], 'status': p['status'], 'dueAt': p.get('dueAt'),
-                                       'sentAt': p.get('sentAt'), 'externalLink': p.get('externalLink')}
+                                       'sentAt': p.get('sentAt'), 'externalLink': p.get('externalLink'),
+                                       'error_message': publishing_error(p) if p['status'] == 'error' else None}
                                       for p in posts if p['channelId'] == a['channel_id']]}
                            for a in active_accounts],
               'blocked_accounts': blocked_accounts,
