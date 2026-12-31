@@ -23,6 +23,7 @@
       "optional": true
     }
   ],
+  "excluded_creator_terms": ["mert", "mertabimula"],
   "timezone": "Europe/Berlin",
   "posting_hours": [
     11,

@@ -2,10 +2,20 @@
 import datetime as dt
 import hashlib
 import json
+import re
 from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
+EXCLUDED_CREATOR_TERMS = json.loads((ROOT / 'config/publishing.json').read_text(encoding='utf-8')).get('excluded_creator_terms', [])
+
+
+def creator_excluded(clip):
+    """Owner editorial exclusions apply to sources and identifiable mentions."""
+    metadata = ' '.join(str(clip.get(k) or '') for k in
+                        ('streamer', 'channel_login', 'title', 'original_title', 'caption'))
+    return any(re.search(r'(?<!\w)' + re.escape(term) + r'(?!\w)', metadata, re.I)
+               for term in EXCLUDED_CREATOR_TERMS)
 
 
 def timestamp(value):
@@ -20,6 +30,8 @@ def digest(path):
 
 
 def rights_for(streamer, when):
+    if creator_excluded({'streamer': streamer}):
+        return None
     revoked = ROOT / 'config/revoked_channels.txt'
     if revoked.exists():
         denied = {line.strip().lower() for line in revoked.read_text(encoding='utf-8').splitlines()
@@ -106,6 +118,8 @@ def automatic_review_for(clip):
 
 def publication_reasons(clip, when):
     reasons = []
+    if creator_excluded(clip):
+        reasons.append('creator excluded by owner')
     if not clip.get('clip_id') or not clip.get('clip_slug'):
         reasons.append('missing Twitch identity')
     source = urlsplit(str(clip.get('source_url', '')))

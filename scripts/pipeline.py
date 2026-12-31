@@ -14,7 +14,7 @@ import unicodedata
 from pathlib import Path
 from urllib.parse import urlparse
 from storage import write_json
-from quality import digest, rights_for
+from quality import digest, rights_for, creator_excluded
 
 SETTINGS = json.loads(Path('config/publishing.json').read_text(encoding='utf-8'))
 WATCHLIST = json.loads(Path('config/watchlist.json').read_text(encoding='utf-8'))
@@ -173,7 +173,8 @@ def authorized_channels():
     revoked = Path('config/revoked_channels.txt')
     denied = {line.strip().lower() for line in revoked.read_text(encoding='utf-8').splitlines()
               if line.strip() and not line.lstrip().startswith('#')} if revoked.exists() else set()
-    return [channel for channel in STREAMERS if channel in approved and channel not in denied]
+    return [channel for channel in STREAMERS if channel in approved and channel not in denied
+            and not creator_excluded({'streamer': channel})]
 
 
 def twitch_api_candidates(range_code='24hr', channels=None):
@@ -439,6 +440,8 @@ def worth_testing(clip):
     metadata was valid (800+ views), even before inspecting actual content.
     Quality must be checked from the video, not guessed from its title.
     """
+    if creator_excluded(clip):
+        return False
     title = clip['title'].lower()
     risky_context = unsuitable_for_gaming(title) or any(
         keyword in title for keyword in (
