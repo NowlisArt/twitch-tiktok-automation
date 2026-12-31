@@ -41886,7 +41886,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-31T22:07:13Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -41921,7 +41921,10 @@
       "reservation_id": "2c6f45cd-2595-4e69-a938-0502984c34e6",
       "buffer_channel_id": "6ae262582f1f5ed648022a42",
       "buffer_handle": "novel.novel601",
-      "buffer_due_at": "2027-01-01T10:00:00+00:00"
+      "buffer_due_at": "2027-01-01T10:00:00.000Z",
+      "buffer_post_id": "6b36d31a5871fb99d51a53b7",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-31T22:11:00.966986+00:00"
     }
   ],
   "processed_ids": [
