@@ -41644,7 +41644,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2026-12-31T15:40:45Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -41679,7 +41679,10 @@
       "reservation_id": "c6f28bb9-6297-426a-9307-0da26fb24d26",
       "buffer_channel_id": "6ad6c095778b240e2f624d3b",
       "buffer_handle": "dreamvoid26",
-      "buffer_due_at": "2026-12-31T18:00:00+00:00"
+      "buffer_due_at": "2026-12-31T18:00:00.000Z",
+      "buffer_post_id": "6b367a1d2d966fc1e3438e33",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2026-12-31T15:50:40.029762+00:00"
     },
     {
       "clip_id": "PatientDepressedHamburgerArgieB8-I1y1T377kMhzXIVq",
