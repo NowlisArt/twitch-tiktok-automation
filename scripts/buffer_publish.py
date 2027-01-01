@@ -400,6 +400,28 @@ def has_ready_clip(state, now):
                for clip in state['created'])
 
 
+def provider_ban_block(account, posts):
+    """Keep reconciling a restricted account, but do not feed a known ban.
+
+    A later confirmed successful publication supersedes an older ban receipt.
+    Scheduled or ambiguous posts are not evidence that the restriction ended.
+    """
+    terminal = [p for p in posts if p.get('channelId') == account['channel_id']
+                and p.get('status') in ('sent', 'error')]
+    def evidence_time(post):
+        try:
+            return timestamp(post.get('sentAt') or post.get('dueAt'))
+        except (ValueError, TypeError):
+            return dt.datetime.min.replace(tzinfo=dt.timezone.utc)
+    bans = [p for p in terminal if p['status'] == 'error'
+            and 'account being banned' in publishing_error(p).lower()]
+    if not bans:
+        return False
+    last_sent = max((evidence_time(p) for p in terminal if p['status'] == 'sent'),
+                    default=dt.datetime.min.replace(tzinfo=dt.timezone.utc))
+    return max(map(evidence_time, bans)) >= last_sent
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser()
     parser.add_argument('--preflight', action='store_true')
@@ -416,7 +438,14 @@ def main(argv=None):
     for account in active_accounts:
         reconcile(state, posts, now, account)
     write_json(STATE, state)
-    proposed = plan_all(state, posts, now, accounts=active_accounts)
+    publishable_accounts = []
+    for account in active_accounts:
+        if provider_ban_block(account, posts):
+            blocked_accounts.append({'id': account['id'], 'reason': 'provider_account_banned'})
+            print('BUFFER ACCOUNT PUBLISHING PAUSED', account['id'], 'provider_account_banned')
+        else:
+            publishable_accounts.append(account)
+    proposed = plan_all(state, posts, now, accounts=publishable_accounts)
     print('BUFFER PLAN', json.dumps({'eligible_slots': len(proposed), 'target_daily_per_account': '3-5',
           'live_channel_posts': len(posts), 'confirmed_sent': sum(p['status'] == 'sent' for p in posts)}))
     if not args.preflight and not args.reconcile and os.getenv('ENABLE_BUFFER_POSTING') == 'true':
