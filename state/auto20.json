@@ -42331,7 +42331,7 @@
       "watchlist_checked_at": "2026-10-25",
       "transcript_subtitles": true,
       "created_at": "2027-01-01T19:36:11Z",
-      "status": "buffer_submission_pending",
+      "status": "buffer_scheduled",
       "rights_status": "user_attested_oral",
       "video_review_status": "technical_checks_only",
       "editing_status": "single_scene_readable_caption_band_v1",
@@ -42366,7 +42366,10 @@
       "reservation_id": "3feadd8d-7868-48d7-8b39-8c9aab3e9ae6",
       "buffer_channel_id": "6ad6c095778b240e2f624d3b",
       "buffer_handle": "dreamvoid26",
-      "buffer_due_at": "2027-01-02T10:00:00+00:00"
+      "buffer_due_at": "2027-01-02T10:00:00.000Z",
+      "buffer_post_id": "6b38030f85d68a419c618237",
+      "buffer_last_reported_status": "scheduled",
+      "buffer_last_checked_at": "2027-01-01T19:46:58.209679+00:00"
     },
     {
       "clip_id": "RockyAuspiciousRadishGivePLZ-rK_-AM4hsM6eZ0NT",
